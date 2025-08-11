@@ -1,0 +1,106 @@
+# Job Scraper - .gitignore
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# Logs and Data
+logs/
+*.log
+data/
+*.csv
+*.json
+*.xlsx
+*.xls
+
+# Configuration files with sensitive data
+config_local.py
+.env
+.env.local
+.env.production
+.env.staging
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Temporary files
+temp/
+tmp/
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# System files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Scraped data and outputs
+morocco_engineering_jobs_*.csv
+morocco_engineering_jobs_*.json
+test_output.*
+
+# Sensitive configuration (if you create separate config files)
+telegram_config.py
+secrets.py
+credentials.json
+
+# Cron job logs
+cron.log
+
+# Any personal notes or documentation
+notes.txt
+TODO.txt
+personal_notes.md
